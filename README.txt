@@ -1,1 +1,0 @@
-Primer commit para añadirme como colaboradora
